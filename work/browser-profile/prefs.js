@@ -45,7 +45,7 @@ user_pref("privacy.bounceTrackingProtection.hasMigratedUserActivationData", true
 user_pref("services.settings.base_attachments_url", "https://firefox.settings.services.mozilla.com/v2|https://firefox-settings-attachments.cdn.mozilla.net/");
 user_pref("services.sync.engine.addresses.available", true);
 user_pref("toolkit.profiles.machineID", "392a1a822ed59b249d4f0b05891172f4a4229ae6");
-user_pref("toolkit.startup.last_success", 1798390299);
+user_pref("toolkit.startup.last_success", 1798391308);
 user_pref("toolkit.telemetry.cachedClientID", "33cc9d04-a8f5-427f-a5b6-f36d02dd7280");
 user_pref("toolkit.telemetry.cachedProfileGroupID", "c35f82b7-868f-4ac1-a10e-73d93eddf36a");
 user_pref("toolkit.telemetry.previousBuildID", "20261218144139");

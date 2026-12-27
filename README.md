@@ -6,6 +6,10 @@ Study Atlas is an offline study library for Bagmati University’s first-semeste
 
 If you downloaded the ZIP, extract it first. Open [index.html](index.html) in a browser and choose **Explore subjects**. Keep the HTML files, `assets/`, and `downloads/` together when moving the library. The chapters, diagrams, and PDFs work offline. External references require internet access.
 
+## Reading appearance
+
+Use **Theme** in the header to choose **Dark**, **Light**, or **System**. System follows your device’s appearance. Your choice carries across the library, including when reading the extracted site offline. PDF files use their original print colours.
+
 ## Find a subject
 
 | Course | Subject | Chapters |
@@ -25,3 +29,7 @@ Use **Download PDF** at the top of the homepage for the [combined 263-page guide
 ## Study with AI
 
 The [prompting guide](prompt-ai.html) includes a reusable syllabus-based prompt, examples for requesting hints, and ways to check generated answers. The [FAQ](faq.html) explains how to use the guides for timed practice and revision.
+
+## Creator
+
+[Manjil Timalsina](creator.html) · [GitHub](https://github.com/Manjil740) · [Instagram](https://www.instagram.com/pretty_unwanted/)

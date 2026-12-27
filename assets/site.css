@@ -5,3 +5,32 @@
 .concept{background:#edf1e8;border:1px solid #cbd6c5;border-radius:10px;margin:24px 0;padding:22px}.concept h3{margin:4px 0 14px;font:normal 26px Georgia,serif}.stages{display:flex;align-items:stretch;gap:20px}.stages div{flex:1;position:relative;display:grid;place-items:center;padding:17px 9px;background:#fffdf7;border:1px solid #c5cebe;border-radius:6px;text-align:center;font-weight:650;font-size:14px}.stages div+div:before{content:'→';position:absolute;left:-18px;color:#537753}.concept p{margin-bottom:0;font-size:14px}.solo{background:#fcf2da;padding:20px;border-radius:7px;margin:24px 0}.solo h2{margin:4px 0}.working,.solo ol{padding-left:27px}.working li,.solo li{padding:6px 0 6px 5px}.working li::marker{font-weight:750;color:#467457}.working{border-left:2px solid #bbd2ba}.demo{background:#243b31;color:#fff;padding:22px;border-radius:8px;margin:20px 0}.demo h3{color:#faf7e9;margin:0 0 8px}.demo button{border:1px solid #9eb2a1;background:#fff8df;color:#193427;border-radius:4px;padding:10px;margin:3px;cursor:pointer;font-weight:bold}.demo button[aria-pressed=true]{background:#a9d8a8}.demo output{display:block;margin:12px 0 0;font-family:monospace;font-size:17px}.demo label{display:block}.demo input{width:min(100%,310px);accent-color:#b5d6a8}.mathplot{margin:16px 0;background:white;border:1px solid #d5ddcf;border-radius:8px;padding:10px}.mathplot figcaption{font-size:13px;color:#445e47}.mathplot img{width:100%}.article{overflow-wrap:anywhere}pre{overflow-wrap:normal}.cardfoot .icon{width:16px}@media(max-width:500px){.stages{flex-direction:column;gap:13px}.stages div+div:before{left:50%;top:-16px;content:'↓'}.concept{padding:16px}.demo button{padding:7px}.article{max-width:100%}}
 
 .chaptermenu summary{font:normal 22px Georgia,serif;margin:0 0 8px}.chaptermenu:not([open]) summary{margin:0}.hero img{object-fit:contain;background:#ece9e0}
+/* Reading appearance */
+.theme-picker {display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-size:13px;font-weight:600}
+.theme-picker select {font:inherit;color:inherit;background:transparent;border:1px solid #8e9d90;border-radius:6px;padding:7px 6px}
+.theme-picker select:focus-visible {outline:3px solid #bd7141;outline-offset:3px}
+@media(min-width:651px){.bar .nav{margin-left:auto}}
+@media(max-width:650px){.theme-picker{order:1;margin-left:auto}.bar .nav{order:2}}
+html[data-theme=dark] {
+  color-scheme:dark;
+  --page:#151d19; --surface:#1d2822; --raised:#24342a; --edge:#45584a;
+  --ink:#ecf1e9; --sub:#bccbbf; --accent:#b5dfb6;
+}
+[data-theme=dark] body,[data-theme=dark] header {background:var(--page);color:var(--ink)}
+[data-theme=dark] :is(header,.hero,.stats,.head,.side,.card,.band,.units a,.concept,.stages div,.mathplot,.cardfoot,.side a,.editor details,td,th,.jump a){border-color:var(--edge)}
+[data-theme=dark] :is(.card,.units a,.mathplot,.stages div,.theme-picker select){background:var(--surface);color:var(--ink)}
+[data-theme=dark] :is(.hero,.band,.side,.concept,pre,.prompt,th){background:var(--raised);color:var(--ink)}
+[data-theme=dark] :is(.hero h1,.head h1,.editor h1,.stats b,.demo h3){color:var(--ink)}
+[data-theme=dark] :is(.eyebrow,.meta,.hero em,.cardfoot,.units small,.article h3,.editor h3,.article a,.editor a,.textlink,.nav a[aria-current],.side a[aria-current],.stages div+div:before){color:var(--accent)}
+[data-theme=dark] :is(.hero p,.head>p,.tips p,.card p,.band p,.stats,footer,.crumb,.sectiontop span,.mathplot figcaption){color:var(--sub)}
+[data-theme=dark] .btn {background:#acd4ae;color:#16271c!important;border-color:#acd4ae}
+[data-theme=dark] .btn:hover {background:#c5e9c5}
+[data-theme=dark] .btn.light {background:transparent;color:var(--accent)!important;border-color:#7f9b82}
+[data-theme=dark] .btn.light:hover,[data-theme=dark] .card:hover {background:#2c3e32}
+[data-theme=dark] .solo {background:#3a3323;color:#fff0c8}
+[data-theme=dark] .working li::marker {color:var(--accent)}
+[data-theme=dark] a:hover {color:#dbf5d5}
+[data-theme=dark] .skip:focus {background:var(--surface);color:var(--ink)}
+[data-theme=dark] .hero img {filter:brightness(.76) saturate(.85)}
+[data-theme=dark] .article img {border-radius:5px}
+[data-theme=dark] .nav a[aria-current] {box-shadow:0 2px var(--accent)}
