@@ -1,0 +1,10 @@
+.git
+.env*
+.local
+work
+outputs
+dist
+tests
+node_modules
+*.pdf
+!downloads/*.pdf
